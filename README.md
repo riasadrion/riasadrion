@@ -1,20 +1,37 @@
 # 👋 Hi, I'm Riasad Rion
 
-👨‍💻 **Full Stack Laravel Developer | Vue.js | React.js | Livewire | AI Integrations | Vibe Fixer**
+### 🤖 AI Automation Engineer | DeFi AI Developer | Full-Stack (Laravel · React · Node.js)
 
-I’m a Full Stack Laravel Developer with 𝟖+ 𝐲𝐞𝐚𝐫𝐬 of experience, specializing in Laravel, Vue.js, & Livewire. I build scalable 🚀 𝐒𝐚𝐚𝐒 MVPs, APIs, and marketplaces with clean architecture and 𝐩𝐫𝐨𝐝𝐮𝐜𝐭𝐢𝐨𝐧-𝐫𝐞𝐚𝐝𝐲 code used by real users.
+I build AI systems that do real work: LLM pipelines, automated workflows and trading bots, backed by **8+ years** of shipping production software. I take ideas from first prompt to deployed product, including the backend, dashboard and infrastructure around the model.
 
-### 🛠️ Tech Stack
-- Laravel, Livewire, Vue.js, React.js, TailwindCSS  
-- MySQL, PostgreSQL, Redis  
-- REST API & AI API Integrations (Claude, OpenAI, Gemini, ElevenLabs, MidJourney, Stable Diffusion, DALL-e 3)  
-- Linux Server Management, VPS, WHM, cPanel 
+## ⚡ What I Build
 
-### 📈 About Me
-📂 GitHub – [github.com/riasadrion](https://github.com/riasadrion)  
-🌐 Website – [wstacks.com](https://wstacks.com)
+**AI automation & engineering**
+- Multi-step LLM pipelines that plan, write, audit and revise their own output
+- Structured JSON outputs, quality gates and multi-model routing through OpenRouter
+- AI features inside SaaS products: text, image and voice
 
-### 🌐 Connect With Me
-💼 [Upwork Profile](https://www.upwork.com/freelancers/riasad)  
-🔗 [LinkedIn Profile](https://www.linkedin.com/in/riasad-rion-81636a98/)  
-📬 riasadrion@gmail.com
+**DeFi & trading automation**
+- Solana trading bots with Jupiter swap execution and DexScreener market data
+- Rules-based strategy engines for Binance, with strategies defined as data instead of code
+- Risk controls first: paper trading, backtesting, daily loss limits and trailing stops
+- Real-time dashboards and Telegram alerts
+
+**SaaS & MVPs**
+- Scalable MVPs, APIs and marketplaces with clean, production-ready architecture
+
+## 🛠️ Tech Stack
+
+- **AI:** Claude, OpenAI, Gemini, OpenRouter, ElevenLabs, Midjourney, Stable Diffusion, DALL-E 3
+- **DeFi & trading:** Solana, Jupiter, DexScreener, Binance, ccxt
+- **Backend:** Laravel, Livewire, Node.js, TypeScript, Fastify, Python
+- **Frontend:** React, Next.js, Vue.js, Nuxt, Tailwind CSS
+- **Data:** PostgreSQL, MySQL, Redis, SQLite, Prisma
+- **Infrastructure:** Docker, Linux servers, VPS, WHM, cPanel
+
+## 🌐 Connect With Me
+
+- 💼 [Upwork](https://www.upwork.com/freelancers/riasad)
+- 🔗 [LinkedIn](https://www.linkedin.com/in/riasadrion/)
+- 🌍 [wstacks.com](https://wstacks.com/)
+- 📬 [riasadrion@gmail.com](mailto:riasadrion@gmail.com)
