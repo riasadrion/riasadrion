@@ -2,6 +2,15 @@
 
 ### 🤖 AI Automation Engineer | DeFi AI Developer | Full-Stack (Laravel · React · Node.js)
 
+## 🌐 Connect With Me
+
+💼 [Upwork](https://www.upwork.com/freelancers/riasad)  
+🔗 [LinkedIn](https://www.linkedin.com/in/riasadrion/)  
+🌍 [wstacks.com](https://wstacks.com/)  
+📬 [riasadrion@gmail.com](mailto:riasadrion@gmail.com)  
+
+## 👨‍💻 About Me
+
 I build AI systems that do real work: LLM pipelines, automated workflows and trading bots, backed by **10+ years** of shipping production software. I take ideas from first prompt to deployed product, including the backend, dashboard and infrastructure around the model.
 
 ## ⚡ What I Build
@@ -28,10 +37,3 @@ I build AI systems that do real work: LLM pipelines, automated workflows and tra
 - **Frontend:** React, Next.js, Vue.js, Nuxt, Tailwind CSS
 - **Data:** PostgreSQL, MySQL, Redis, SQLite, Prisma
 - **Infrastructure:** Docker, Linux servers, VPS, WHM, cPanel
-
-## 🌐 Connect With Me
-
-- 💼 [Upwork](https://www.upwork.com/freelancers/riasad)
-- 🔗 [LinkedIn](https://www.linkedin.com/in/riasadrion/)
-- 🌍 [wstacks.com](https://wstacks.com/)
-- 📬 [riasadrion@gmail.com](mailto:riasadrion@gmail.com)
