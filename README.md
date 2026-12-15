@@ -2,7 +2,7 @@
 
 ### 🤖 AI Automation Engineer | DeFi AI Developer | Full-Stack (Laravel · React · Node.js)
 
-I build AI systems that do real work: LLM pipelines, automated workflows and trading bots, backed by **8+ years** of shipping production software. I take ideas from first prompt to deployed product, including the backend, dashboard and infrastructure around the model.
+I build AI systems that do real work: LLM pipelines, automated workflows and trading bots, backed by **10+ years** of shipping production software. I take ideas from first prompt to deployed product, including the backend, dashboard and infrastructure around the model.
 
 ## ⚡ What I Build
 
